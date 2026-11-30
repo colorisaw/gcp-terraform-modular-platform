@@ -2,6 +2,7 @@
 **/.terraform/*
 *.tfstate
 *.tfstate.*
+modules/**/.terraform.lock.hcl
 crash.log
 crash.*.log
 override.tf
@@ -14,4 +15,3 @@ override.tf.json
 !*.tfvars.example
 *.json
 .env
-.terraform.lock.hcl
