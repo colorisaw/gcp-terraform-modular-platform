@@ -17,3 +17,8 @@ output "vpc_connector_id" {
   description = "Serverless VPC Access Connector ID at dev environment."
   value       = module.network.vpc_connector_id
 }
+
+output "cloud_run_url" {
+  description = "Cloud Run service URL do serviço Cloud at dev environment."
+  value       = module.compute.service_url
+}
