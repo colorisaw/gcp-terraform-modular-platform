@@ -26,3 +26,17 @@ module "database" {
 
   depends_on = [module.network, module.security]
 }
+
+module "compute" {
+  source = "../../modules/compute"
+
+  project_id            = var.project_id
+  region                = var.region
+  environment           = var.environment
+  service_account_email = module.security.app_service_account_email
+  vpc_connector_id      = module.network.vpc_connector_id
+  db_password_secret_id = module.security.db_password_secret_id
+  db_host               = module.database.private_ip_address
+
+  depends_on = [module.network, module.security, module.database]
+}
