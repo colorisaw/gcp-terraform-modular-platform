@@ -1,6 +1,7 @@
 variable "project_id" {
   description = "GCP project ID for provisioned infrastructure."
   type        = string
+  default     = "vitrine-tf-platform-261127"
 }
 
 variable "region" {
