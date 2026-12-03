@@ -56,3 +56,9 @@ variable "allow_unauthenticated" {
   type        = bool
   default     = true
 }
+
+variable "deletion_protection" {
+  description = "Protects service from acidental deletion on Cloud Run."
+  type        = bool
+  default     = true
+}

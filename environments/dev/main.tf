@@ -23,6 +23,7 @@ module "database" {
   environment           = var.environment
   vpc_id                = module.network.vpc_id
   db_password_secret_id = module.security.db_password_secret_id
+  deletion_protection   = false
 
   depends_on = [module.network, module.security]
 }
