@@ -4,3 +4,5 @@ terraform {
     prefix = "environments/dev"
   }
 }
+
+// forced deploy
