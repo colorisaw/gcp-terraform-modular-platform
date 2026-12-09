@@ -30,6 +30,6 @@ variable "vpc_connector_cidr" {
 
 variable "deletion_protection" {
   description = "Enable terraform destroy from local command after testing"
-  type = boolean
-  value = false
+  type        = bool
+  default     = false
 }
