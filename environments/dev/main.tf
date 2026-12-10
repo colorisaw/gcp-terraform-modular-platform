@@ -38,7 +38,7 @@ module "compute" {
   vpc_connector_id      = module.network.vpc_connector_id
   db_password_secret_id = module.security.db_password_secret_id
   db_host               = module.database.private_ip_address
-  deletion_protection = var.deletion_protection
+  deletion_protection   = var.deletion_protection
 
   depends_on = [module.network, module.security, module.database]
 }
