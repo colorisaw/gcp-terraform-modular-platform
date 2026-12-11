@@ -44,7 +44,7 @@ A modular, production-inspired Infrastructure as Code (IaC) platform on Google C
 
 ## Documentation Index
 
-- [Architecture Overview](docs/architecture.md)
+- [Architecture Overview](./docs/architecture.md)
 
 - [Terraform Modules Reference](docs/modules.md))
 
