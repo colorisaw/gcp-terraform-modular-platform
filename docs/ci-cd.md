@@ -36,5 +36,5 @@ This ensures infrastructure checks only run when relevant Terraform or pipeline 
 - Root executable directories `bootstrap/` and `environments/dev/`) track `.terraform.lock.hcl` in Git to record provider versions and hashes.
 - `-lockfile=readonly` was omitted from terraform init in CI to avoid blocking PRs when new providers (such as hashicorp/random) are introduced across platforms; hardening lockfile checks via terraform providers lock is tracked as a future governance improvement.
 
-Refer to issue [enforce deterministic Terraform provider lockfiles without developer friction]([https://github.com/colorisaw/gcp-terraform-modular-platform/issues/6#issue-6707505015](https://github.com/colorisaw/gcp-terraform-modular-platform/issues/6#issue-6707505015)) for details.
+Refer to issue [enforce deterministic Terraform provider lockfiles without developer friction](https://github.com/colorisaw/gcp-terraform-modular-platform/issues/6#issue-6707505015) for details.
 
