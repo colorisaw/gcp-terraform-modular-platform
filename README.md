@@ -32,6 +32,25 @@ A modular, production-inspired Infrastructure as Code (IaC) platform on Google C
 
 - `.github/workflows/terraform-dev.yml`: Automated `fmt`, `validate`, PR `plan` comment, and `main` `apply` pipeline.
 
+  ### Directory tree
+```bash
+gcp-terraform-modular-platform/
+├── README.md
+├── docs/
+│   ├── architecture.md
+│   ├── modules.md
+│   ├── ci-cd.md
+│   └── runbook-finops.md
+├── bootstrap/
+├── modules/
+│   ├── network/
+│   ├── security/
+│   ├── database/
+│   └── compute/
+└── environments/
+    └── dev/
+ ``` 
+
 ## Quickstart
 
 1. **Bootstrap (one-time):** Provision the remote state GCS bucket and Workload Identity Federation resources in `bootstrap/`, then configure `GCP_WORKLOAD_IDENTITY_PROVIDER` and `GCP_SERVICE_ACCOUNT_EMAIL` in GitHub Actions Repository Variables.
