@@ -1,16 +1,6 @@
 # Terraform Modules Reference
 
-## 1. `bootstrap/`
-
-Creates the prerequisite foundation required before automated CI/CD runs can execute Terraform:
-
-- **GCS Remote State Bucket:** Stores shared Terraform state `terraform.tfstate`) with state locking so local CLI and GitHub Actions remain synchronized.
-
-- **Workload Identity Federation (Pool & OIDC Provider):** Establishes trust between GitHub Actions OIDC tokens and GCP.
-
-- **CI/CD Service Account & IAM:** Grants Terraform deployment permissions to the federated identity.
-
-## 2. `modules/network/`
+## 1. `modules/network/`
 
 Provisions the private network foundation in `southamerica-east1`:
 
@@ -24,7 +14,7 @@ Provisions the private network foundation in `southamerica-east1`:
 
 - **Key Outputs:** `vpc_id`, `vpc_name`, `private_subnet_id`, `vpc_connector_id`.
 
-## 3. `modules/security/`
+## 2. `modules/security/`
 
 Manages workload identity and secret storage without exposing plaintext credentials:
 
@@ -38,7 +28,7 @@ Manages workload identity and secret storage without exposing plaintext credenti
 
 - **Key Outputs:** `app_service_account_email`, `db_password_secret_id`.
 
-## 4. `modules/database/`
+## 3. `modules/database/`
 
 Provisions the managed PostgreSQL database tier:
 
@@ -48,7 +38,7 @@ Provisions the managed PostgreSQL database tier:
 
 - **Key Outputs:** `private_ip_address`, `instance_name`.
 
-## 5. `modules/compute/`
+## 4. `modules/compute/`
 
 Deploys the serverless container workload on Cloud Run v2:
 
@@ -62,7 +52,20 @@ Deploys the serverless container workload on Cloud Run v2:
 
 - **Key Outputs:** `service_name`, `service_url`.
 
-## 6. `environments/dev/`
+
+# Other References
+
+## 1. `bootstrap/`
+
+Creates the prerequisite foundation required before automated CI/CD runs can execute Terraform:
+
+- **GCS Remote State Bucket:** Stores shared Terraform state `terraform.tfstate`) with state locking so local CLI and GitHub Actions remain synchronized.
+
+- **Workload Identity Federation (Pool & OIDC Provider):** Establishes trust between GitHub Actions OIDC tokens and GCP.
+
+- **CI/CD Service Account & IAM:** Grants Terraform deployment permissions to the federated identity.
+
+## 2. `environments/dev/`
 
 Composes all four modules into a cohesive environment:
 
