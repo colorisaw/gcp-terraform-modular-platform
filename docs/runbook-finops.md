@@ -6,7 +6,8 @@ While Cloud Run scales to zero (`min_instance_count = 0`) when idle, the followi
 - **Serverless VPC Access Connector (`vpc-conn-dev`):** Billed per instance-hour while active.
 - **Cloud NAT (`google_compute_router_nat`):** Billed per gateway-hour and data processed.
 
-Always destroy `environments/dev` after completing testing or video demonstrations to preserve GCP credits and/or avoid unexpected charges.
+> [!CAUTION]
+> Always destroy `environments/dev` after completing testing or video demonstrations to preserve GCP credits and/or avoid unexpected charges.
 
 ## End-to-End Verification Steps
 
