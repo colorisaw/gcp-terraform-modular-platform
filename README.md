@@ -44,11 +44,11 @@ A modular, production-inspired Infrastructure as Code (IaC) platform on Google C
 
 ## Documentation Index
 
-- [Architecture Overview](docs/[architecture.md](http://architecture.md))
+- [Architecture Overview](docs/architecture.md)
 
-- [Terraform Modules Reference](docs/[modules.md](http://modules.md))
+- [Terraform Modules Reference](docs/modules.md))
 
-- [CI/CD & OIDC Pipeline](docs/[ci-cd.md](http://ci-cd.md))
+- [CI/CD & OIDC Pipeline](docs/ci-cd.md))
 
-- [FinOps & Teardown Runbook](docs/[runbook-finops.md](http://runbook-finops.md))
+- [FinOps & Teardown Runbook](docs/runbook-finops.md))
 
